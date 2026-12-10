@@ -1,0 +1,11 @@
+# Windows binaries and PDBs (re-collect locally from System32 / msdl.microsoft.com)
+binaries/*.dll
+binaries/*.bin
+binaries/symbols/*.pdb
+
+# Build / Python / OS artifacts
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
